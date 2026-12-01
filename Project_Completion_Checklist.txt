@@ -1,0 +1,24 @@
+PROJECT PACKAGE CHECKLIST
+
+Included:
+[✓] Course-aligned Code, Report, Presentation, Dataset, README, and Links files
+[✓] Jupyter notebook
+[✓] Companion Python source file
+[✓] Report PDF and editable DOCX
+[✓] 15-slide PowerPoint presentation
+[✓] Dataset CSV and original archive when available
+[✓] Dataset information and source URLs
+[✓] Notebook figures
+[✓] Requirements file
+[✓] README with run instructions and limitations
+
+Still requires the student/group:
+[ ] Add actual student names, IDs, group number, course, and instructor to the report cover.
+[ ] Upload the presentation or recorded demonstration to Google Drive and paste its shareable URL into Links.txt.
+[ ] Run all notebook cells in the group's own Colab/Jupyter environment and confirm successful execution.
+[ ] Verify all cited scholarly reference metadata and follow the institution's academic integrity and AI-use policy.
+[ ] Ensure every group member can explain the notebook, preprocessing, models, metrics, results, and limitations during the viva.
+
+Important:
+The report describes classification of recorded 2015 survey status, not prediction of future diabetes onset.
+The test set was consulted during iterative model selection; it is not an untouched final holdout.
