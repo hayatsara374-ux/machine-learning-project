@@ -21,6 +21,10 @@
 4. If running locally, install the packages listed in `Code/requirements.txt`.
 5. Review the report and presentation alongside the notebook outputs.
 
+## Project Demonstration
+[Watch Project Demo](https://youtu.be/FN-TBeJ_hQU)
+
+https://youtu.be/FN-TBeJ_hQU
 ## Dataset and project scope
 
 The dataset contains 253,680 survey records and 21 input features plus the
